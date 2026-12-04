@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lidtranker"
+version = "0.1.0"
+description = "Relative laser-damage resistance ranking for crystalline materials"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy==1.26.4", "pandas==2.3.3", "torch==2.2.1", "scipy==1.16.3"]
+
+[project.optional-dependencies]
+cif = ["alignn==2025.4.1", "dgl==1.1.1", "jarvis-tools==2025.5.30"]
+reproduce = ["scikit-learn==1.7.2", "lightgbm==4.6.0", "optuna==4.5.0", "jupyter"]
+
+[project.scripts]
+lidtranker = "lidtranker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lidtranker = ["model_manifest.json", "reference_eg_mp.csv"]

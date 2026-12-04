@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the LIDTRanker software and its accompanying paper."
+title: "LIDTRanker"
+type: software
+authors:
+  - name: "LIDTRanker contributors"
+version: 0.1.0
