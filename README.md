@@ -45,4 +45,4 @@ See the [quickstart notebook](examples/quickstart.ipynb) for examples covering o
 
 ## Data and paper reproduction
 
-The companion archive contains the frozen ensemble, datasets, and source data. See the [reproduction guide](docs/reproduce-paper.md) for the screening results, evaluation over five training–validation splits, and the links between repository files and manuscript figures. Citation metadata is provided in [CITATION.cff](CITATION.cff).
+The companion archive contains the frozen ensemble, datasets, and source data. See the [reproduction guide](docs/reproduce-paper.md) for the screening results, evaluation over five training–validation splits, and the links between repository files and manuscript figures.
